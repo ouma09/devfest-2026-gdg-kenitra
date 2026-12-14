@@ -4,6 +4,9 @@ The demo for the DevFest 2026 talk at GDG Kenitra. A team of agents helps an
 organizer plan a one-day hackathon, built with Google's Agent Development Kit
 (ADK) and Gemini on Vertex AI.
 
+The talk slides are in `7 Days to a Hackathon - Agent Teams with ADK.html`;
+open the file in a browser.
+
 | Pattern | Where |
 |---|---|
 | Router | `front_door`: small talk gets a direct reply; only planning requests start the crew |
@@ -45,6 +48,7 @@ deprecated in favor of `Workflow`.
 │   ├── callbacks.py     stops agents from re-calling a tool forever
 │   └── data/            fictional venues, speakers, sponsors
 ├── tests/smoke_test.py  offline test with a fake model
+├── 7 Days to a Hackathon - Agent Teams with ADK.html   the talk slides
 ├── setup.ps1            one-time setup on Windows (PowerShell)
 ├── setup.sh             one-time setup in Cloud Shell / Linux / macOS
 └── requirements.txt     google-adk pinned to 2.16.1
