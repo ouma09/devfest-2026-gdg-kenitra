@@ -1,0 +1,11 @@
+[
+  {"name": "Salma B.", "topic": "Multi-agent systems in production", "city": "Kenitra"},
+  {"name": "Youssef A.", "topic": "Evaluating LLM agents", "city": "Rabat"},
+  {"name": "Imane K.", "topic": "Building with Gemini and ADK", "city": "Casablanca"},
+  {"name": "Hamza E.", "topic": "Darija NLP", "city": "Kenitra"},
+  {"name": "Nour L.", "topic": "MCP servers and tools", "city": "Rabat"},
+  {"name": "Karim T.", "topic": "Cloud Run for AI apps", "city": "Tangier"},
+  {"name": "Aya M.", "topic": "Responsible AI and guardrails", "city": "Casablanca"},
+  {"name": "Omar R.", "topic": "Hackathon judging and pitching", "city": "Kenitra"},
+  {"name": "Meriem S.", "topic": "RAG pipelines", "city": "Rabat"}
+]

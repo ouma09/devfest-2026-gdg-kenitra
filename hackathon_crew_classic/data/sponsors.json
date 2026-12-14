@@ -1,0 +1,7 @@
+[
+  {"name": "Atlas Cloud Partners", "interests": ["cloud", "agents", "devops"], "tiers": {"gold": 2500, "silver": 1200}},
+  {"name": "Kenitra Digital Fund", "interests": ["local talent", "students", "startups"], "tiers": {"gold": 2000, "silver": 1000}},
+  {"name": "Sebou Telecom", "interests": ["connectivity", "events", "youth"], "tiers": {"gold": 3000, "silver": 1500}},
+  {"name": "Medina Coffee Roasters", "interests": ["community", "food", "events"], "tiers": {"in_kind": 800}},
+  {"name": "NorthAfrica AI Lab", "interests": ["ai research", "agents", "nlp"], "tiers": {"gold": 2500, "silver": 1200}}
+]

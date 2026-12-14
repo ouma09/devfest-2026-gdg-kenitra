@@ -1,0 +1,11 @@
+[
+  {"name": "Sebou Innovation Hall", "city": "Kenitra", "capacity": 80, "price_mad": 3200, "has_wifi": true, "rating": 4.8},
+  {"name": "Riverside Tech Loft", "city": "Kenitra", "capacity": 60, "price_mad": 2600, "has_wifi": true, "rating": 4.6},
+  {"name": "Campus Coworking Kenitra", "city": "Kenitra", "capacity": 70, "price_mad": 1800, "has_wifi": true, "rating": 4.3},
+  {"name": "Youth Center Hall B", "city": "Kenitra", "capacity": 100, "price_mad": 900, "has_wifi": false, "rating": 3.9},
+  {"name": "Bouregreg Digital Space", "city": "Rabat", "capacity": 90, "price_mad": 4000, "has_wifi": true, "rating": 4.9},
+  {"name": "Agdal Startup House", "city": "Rabat", "capacity": 60, "price_mad": 2100, "has_wifi": true, "rating": 4.5},
+  {"name": "Maarif Makers Lab", "city": "Casablanca", "capacity": 120, "price_mad": 5200, "has_wifi": true, "rating": 4.7},
+  {"name": "Old Medina Co-Lab", "city": "Casablanca", "capacity": 50, "price_mad": 1700, "has_wifi": true, "rating": 4.2},
+  {"name": "Strait View Hub", "city": "Tangier", "capacity": 70, "price_mad": 2900, "has_wifi": true, "rating": 4.6}
+]
